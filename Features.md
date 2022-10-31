@@ -14,7 +14,7 @@
 * Schnell und performant dank Cache-Funktionalität!
 * Durchgehend valider XHTML und RSS Code!
 * Benötigt keine Datenbank, wie z.B. MySQL!
-* Benötigt PHP ab V4.3 und ist voll kompatibel mit PHP5!
+* Benötigt PHP ab V5.3 und ist voll kompatibel mit PHP 8!
 * **Neu** ab V1.0.1: Update-Routine für sukzessive Aktualisierungen!
 * **Neu** ab V1.0.2: CAPTCHA Option für Kommentare gegen Spambots!
 * **Neu** ab V1.0.3: Redesign der Buttons und mehr BBCode!
@@ -22,3 +22,4 @@
 * **Neu** ab V1.0.4: News filtern nach Kategorien!
 * **Neu** ab V1.0.5: Unterstützung für AddThis-Button!
 * **Neu** ab V1.0.6: BBCode für iFrames!
+* **Neu** ab V1.0.7: Unterstützung für PHP 8!
